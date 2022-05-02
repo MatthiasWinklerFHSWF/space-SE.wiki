@@ -1,4 +1,4 @@
-Stakeholder: 
+# Stakeholder: 
 - FH SWF allgemein 
 - Studenten
 - Raumsponsor

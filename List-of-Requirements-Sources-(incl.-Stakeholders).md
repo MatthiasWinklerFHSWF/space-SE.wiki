@@ -13,10 +13,6 @@ __________________
 **System Requirements:**
 - Speicherung in Datei, jedoch keine klassiche Datenbank
 
-
-**Requirements Types: Overview:**
-- 
-
 **Requirements Types: Functional Requirements:**
 - verbindliche Raumbuchung von freien für Studierende 
 - Buchungsübersicht für Studierende

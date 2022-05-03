@@ -11,7 +11,7 @@ __________________
 - Buchungsübersicht (wie genau wird das umgesetzt? > als Kalender oder anonym?)
 
 **System Requirements:**
-- Speicherung in Datei, jedoch keine klassiche Datenbank
+- Speicherung in Datei, jedoch keine klassische Datenbank
 
 **Requirements Types: Functional Requirements:**
 - verbindliche Raumbuchung von freien für Studierende 
@@ -39,7 +39,7 @@ __________________
 - Portability: Einfache Nutzung über eine Vielzahl von Geräten
 
 **Requirements Types: Constraints:**
-- Speicherung in Datei, jedoch keine klassiche Datenbank
+- Speicherung in Datei, jedoch keine klassische Datenbank
 - Programm soll auf java Basis beruhen
 
 
@@ -50,8 +50,3 @@ __________________
 - Unklarheiten müssen mit Stakeholdern besprochen werden
 - Termine müssen eingehalten werden und die Abgabe fristgerecht erfolgen 
 - Java Coding Guidelines müssen "erfüllt" werden
-
-
-
-
-

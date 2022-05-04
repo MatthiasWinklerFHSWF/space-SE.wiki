@@ -12,6 +12,7 @@
 - anzeigen Buchung 
 - anzeigen freie Räume 
 - löschen Account 
+- Ansicht Raumbelegsplan (anonym)
 
 # Use Cases vom Raumsponsor:
 - hinzufügen der Räume 

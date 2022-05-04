@@ -13,7 +13,7 @@
 - anzeigen freie Räume 
 - löschen Account 
 
-# Use Cases vom raum Sponsor:
+# Use Cases vom Raumsponsor:
 - hinzufügen der Räume 
 - löschen der Räume 
 - erfassen Raumstatus 

@@ -1,5 +1,9 @@
 # Stakeholder: 
-- FH SWF allgemein 
+- Sicherheitsdienst 
+vpis(darf der drüber buchen ) 
+- Studenplaner
+- Putzfrauen/Männer (ansicht) 
+- Professoren 
 - Studenten
 - Raumsponsor
 __________________

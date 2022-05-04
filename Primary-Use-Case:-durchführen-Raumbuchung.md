@@ -4,8 +4,8 @@ Success end condition: erfolgreiche Raumbuchung
 Failed end condition: nicht erfolgreiche Raumbuchung
 Primary actor: Benutzer (Student) 
 Other actors: 
-Trigger:
-Normal Flow:
+Trigger: Bedarf an Raum
+Normal Flow: 
 Altenate flows:
 Extensions:
 Related information:

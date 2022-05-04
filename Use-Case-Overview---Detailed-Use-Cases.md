@@ -4,7 +4,7 @@
 - Raum Sponsor 
 - Admin
 
-# Use Cases im System: 
+# Use Case Benutzer (registrierte + unregistrierte): 
 - Erstelle Account 
 - Login Account 
 - durchführen der Buchung 

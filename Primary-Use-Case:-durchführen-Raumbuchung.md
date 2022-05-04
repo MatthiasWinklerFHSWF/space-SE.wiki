@@ -12,11 +12,11 @@ Other actors:
 
 Trigger: Bedarf an Raum
 
-Normal Flow: Login User > 
+Normal Flow: Login User > anzeigen freie Räume > buchung freier Raum
 
-Altenate flows:
+Alternate flows: erstelle Account > ....
 
 Extensions:
 
-Related information:
+Related information: anzeigen Buchung
 

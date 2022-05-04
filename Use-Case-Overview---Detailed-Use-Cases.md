@@ -5,9 +5,9 @@
 - Admin
 
 # Use Case Benutzer (registrierte + unregistrierte): 
-- Erstelle Account 
+- **Erstelle Account **
 - Login Account 
-- durchführen der Buchung 
+- **durchführen der Buchung** 
 - stornieren Buchung 
 - anzeigen Buchung 
 - anzeigen freie Räume 

@@ -2,7 +2,7 @@ Name: Ansicht des Raumbelegplans
 
 Precondition: hinzufügen der Räume, erfassen Raumstatus
 
-Success end condition: Raumbelegsplan aufrufen 
+Success end condition: Raumbelegsplan aufrufen, ansicht im kalender ?, 
 
 Failed end condition: keine Ansicht des Raumbelegsplan
 

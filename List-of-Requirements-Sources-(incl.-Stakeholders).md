@@ -1,8 +1,10 @@
+# Anmeldesysteme:
+- vpis-Anmeldung (darf der drüber buchen ) 
+
 # Stakeholder: 
 - Sicherheitsdienst 
-- vpis(darf der drüber buchen ) 
 - Studenplaner / Raumplaner
-- Putzfrauen/Männer (ansicht) 
+- Putzfrauen/Männer (Ansicht) 
 - Professoren 
 - Studenten
 - Raumsponsor

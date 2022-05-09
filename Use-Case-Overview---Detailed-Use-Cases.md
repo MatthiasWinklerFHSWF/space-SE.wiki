@@ -3,6 +3,11 @@
 - Studenten 
 - Raum Sponsor 
 - Admin
+- Raumplaner
+- Sicherheitsdienst
+- Reinigungskräfte
+- Professoren / Dozenten
+
 
 # Use Case Benutzer (registrierte + unregistrierte): 
 - **Erstelle Account**

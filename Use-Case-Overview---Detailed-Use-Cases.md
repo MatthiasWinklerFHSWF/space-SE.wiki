@@ -29,5 +29,6 @@
 - ändern der Einstellungen 
 - ändern Zeitangaben 
 
-# Datei in LucidChart
-https://lucid.app/lucidchart/d5b10b0e-390a-4b9e-b353-7736f3c1cb9c/edit?invitationId=inv_9e66e8f0-34a2-4acb-9718-69a41049fe80
+# Use Case Diagramm
+![Anwendungsfalldiagramm](https://user-images.githubusercontent.com/95694331/167471873-dcea6ecf-092f-45b7-b8a8-b5c767e1232c.jpeg)
+

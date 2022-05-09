@@ -1,7 +1,7 @@
 # Stakeholder: 
 - Sicherheitsdienst 
-vpis(darf der drüber buchen ) 
-- Studenplaner
+- vpis(darf der drüber buchen ) 
+- Studenplaner / Raumplaner
 - Putzfrauen/Männer (ansicht) 
 - Professoren 
 - Studenten

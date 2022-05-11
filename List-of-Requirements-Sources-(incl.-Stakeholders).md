@@ -23,7 +23,7 @@ __________________
 
 
 **Requirements Types: Functional Requirements:**
-- verbindliche Raumbuchung von freien für Studierende 
+- verbindliche Raumbuchung von freien Räumen 
 - Buchungsübersicht für Studierende
 - Buchungsübersicht für Raumsponsor 
 - 

@@ -6,10 +6,14 @@ _______________________
 # Stakeholder: 
 - Studenten
 - Studenplaner / Raumplaner
+- Professoren 
 - Raumsponsor
 - Sicherheitsdienst 
+- Reinigungspersonal
 
-- Putzfrauen/Männer (Ansicht) 
+Stundenten: 
+
+
 
 
 

@@ -4,12 +4,15 @@
 _______________________
 
 # Stakeholder: 
-- Sicherheitsdienst 
-- Studenplaner / Raumplaner
-- Putzfrauen/Männer (Ansicht) 
-- Professoren 
 - Studenten
+- Studenplaner / Raumplaner
 - Raumsponsor
+- Sicherheitsdienst 
+
+- Putzfrauen/Männer (Ansicht) 
+
+
+
 __________________
 
 # **List of Requirements**

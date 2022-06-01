@@ -10,6 +10,7 @@ Interfaces so wenig wie möglich ändern-> gut wie möglich parameter u.s.w
 ladeallebuchungen (): buchung [*]
 speicherbuchungen( buchung: Buchung): boolean                eine Buchung 
 
-ladebuchung (raum: raum) 
-
+ladebuchung (raum: raum)
+zugriffsmodell kompositionen  
+unterschiedliche klassen 
 

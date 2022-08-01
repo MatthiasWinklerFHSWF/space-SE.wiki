@@ -54,7 +54,7 @@ td
 .xl65
 	{mso-number-format:"Short Time";}
 -->
-</style>
+
 </head>
 
 <body link="#0563C1" vlink="#954F72">
